@@ -1,13 +1,6 @@
 ---
-title: Bienvenue
-description: Qui est Ulysse Gagné, avec son CV, et le tuteur socratique qu'Ulysse a bâti pour étudier avec l'IA.
+title: Ulysse Gagné
+noindex: true
 ---
 
-Ce site a deux parties :
-
-- **[[a-propos|À propos]]** : qui est Ulysse Gagné, avec son CV.
-- **[[tuteur|Le tuteur socratique]]** : le tuteur qu'Ulysse a bâti pour étudier avec l'IA.
-
-#### Deux pages temporaires
-
-[Nora](/study-system) · [Félix](/never-enough)
+<!-- Empty on purpose since Dec 27, 2026: the V0 is down (git tag v0) and the V1 starts here, one piece at a time. `noindex` goes when the V1 comes out. -->

@@ -49,16 +49,20 @@ const pages = (await getCollection('pages', (page) => !page.data.noindex))
 		}
 	</script>
 	<h1>Ce fichier n’existe pas</h1>
-	<p>Voici ceux qui existent&nbsp;:</p>
-	<ul>
-		{
-			pages.map((page) => (
-				<li>
-					<a href={page.href}>{page.title}</a>
-				</li>
-			))
-		}
-	</ul>
+	{
+		pages.length > 0 && (
+			<>
+				<p>Voici ceux qui existent&nbsp;:</p>
+				<ul>
+					{pages.map((page) => (
+						<li>
+							<a href={page.href}>{page.title}</a>
+						</li>
+					))}
+				</ul>
+			</>
+		)
+	}
 	<script is:inline>
 		// The path at the top shows the address that was asked for.
 		{

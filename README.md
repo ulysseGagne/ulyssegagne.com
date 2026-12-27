@@ -2,6 +2,10 @@
 
 Ulysse Gagné's personal website: a folder of Markdown files, turned into web pages by [Astro](https://astro.build) and published on GitHub Pages at [ulyssegagne.com](https://ulyssegagne.com).
 
+## Since Dec 27, 2026: one empty page
+
+The V0 is down, whole, and nothing of it was deleted: it's the git tag `v0` (`git checkout v0`, then `npm run dev`, shows it again). The V1 starts from `site/index.md`, empty and hidden from search engines, one piece at a time. Still online besides: `/yt` and `/yt-cadre`, the video player, which other tools of Ulysse's use: keep them working whatever else changes. The pages named as examples below (`a-propos`, `tuteur`, `guide-de-style`, the two for friends) are the V0's.
+
 ## Where pages live
 
 The whole site is the folder `site/`. Each `.md` file is a page, at the address of its path:
