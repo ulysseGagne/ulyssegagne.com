@@ -263,10 +263,8 @@ import '../styles/global.css';
 		$('fs').addEventListener('click', full);
 		document.addEventListener('keydown', function (ev) {
 			if (!player || ev.metaKey || ev.ctrlKey || ev.altKey) return;
-			if (ev.key == ' ' || ev.key == 'k') { ev.preventDefault(); toggle(); }
+			if (ev.key == ' ') { ev.preventDefault(); toggle(); }
 			else if (ev.key == 'ArrowLeft' || ev.key == 'ArrowRight') { ev.preventDefault(); move(ev.key == 'ArrowLeft' ? -5 : 5); }
-			else if (ev.key == 'f' && document.fullscreenEnabled) full();
-			else if (ev.key == 'm') $('snd').click();
 		});
 		var s = document.createElement('script');
 		s.src = 'https://www.youtube.com/iframe_api';

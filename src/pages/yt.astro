@@ -5,10 +5,11 @@ import Base from '../layouts/Base.astro';
 // Le lecteur de YouTube, sans ses commandes et hors d'atteinte de la souris : aucune de ses rangées ni de ses menus
 // ne peut s'ouvrir. La page a ses propres commandes, et couvre l'image une fois la vidéo finie, là où YouTube
 // montre d'autres vidéos. Adresse courte : /yt/<id> (404.astro y mène).
+// Ni titre ni mode d'emploi (Ulysse, 2026-12-27 : « it's already obvious what this page is ») : le clavier n'a que
+// l'espace et les flèches.
 ---
 
-<Base title="Une vidéo, par son lien" description="Une vidéo YouTube, par son lien, sans rien autour." noindex>
-	<h1>Une vidéo, par son lien</h1>
+<Base title="Vidéo" description="Une vidéo YouTube, sans rien autour." noindex>
 	<div id="video" hidden>
 		<div id="stage">
 			<div id="box">
@@ -26,7 +27,6 @@ import Base from '../layouts/Base.astro';
 				<button id="fs" type="button">Plein écran</button>
 			</div>
 		</div>
-		<p class="keys">Espace : lecture ou pause. Flèches : 5 secondes. F : plein écran. M : son.</p>
 	</div>
 	<form id="f">
 		<input id="link" placeholder="Coller un lien YouTube" autocomplete="off" />
@@ -147,7 +147,6 @@ import Base from '../layouts/Base.astro';
 		font-variant-numeric: tabular-nums;
 		white-space: nowrap;
 	}
-	.keys,
 	#note {
 		color: var(--muted);
 	}
@@ -275,10 +274,8 @@ import Base from '../layouts/Base.astro';
 		$('fs').addEventListener('click', full);
 		document.addEventListener('keydown', function (ev) {
 			if (!player || ev.target.tagName == 'INPUT' || ev.metaKey || ev.ctrlKey || ev.altKey) return;
-			if (ev.key == ' ' || ev.key == 'k') { ev.preventDefault(); toggle(); }
+			if (ev.key == ' ') { ev.preventDefault(); toggle(); }
 			else if (ev.key == 'ArrowLeft' || ev.key == 'ArrowRight') { ev.preventDefault(); move(ev.key == 'ArrowLeft' ? -5 : 5); }
-			else if (ev.key == 'f') full();
-			else if (ev.key == 'm') $('snd').click();
 		});
 		var s = document.createElement('script');
 		s.src = 'https://www.youtube.com/iframe_api';
