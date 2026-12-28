@@ -77,7 +77,7 @@
 
   /* Wider than tall, a computer or a phone on its side: the map fills the window, the text at its left */
   @media (min-width: 35rem) and (min-aspect-ratio: 1/1) {
-    :root { --edge: clamp(1.25rem, 5vw, 5rem); --text: min(24rem, 42vw); }
+    :root { --edge: clamp(1.25rem, 5vw, 5rem); --text: min(27rem, 42vw); }
     body { grid-template: auto 1fr / minmax(0, 1fr); }
     h1 { grid-area: 1 / 1; z-index: 1; width: calc(var(--edge) + var(--text)); padding: clamp(1rem, 9vh, 6rem) 0 1.25rem var(--edge); font-size: clamp(1.5rem, 1rem + 1.7vw, 2.6rem); }
     .panel { grid-area: 2 / 1; z-index: 1; width: calc(var(--edge) + var(--text)); min-height: 0; padding: 0 0 1rem var(--edge); }
